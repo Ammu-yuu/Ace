@@ -1,0 +1,9 @@
+{
+  "spritesDir": "sprites",
+  "animations": {
+    "idle":      { "frames": ["shime1.png", "shime2.png", "shime3.png"], "fps": 3 },
+    "listening": { "frames": ["shime11.png", "shime12.png"], "fps": 3 },
+    "thinking":  { "frames": ["shime40.png"], "fps": 1 },
+    "speaking":  { "frames": ["shime1.png", "shime35.png"], "fps": 6 }
+  }
+}

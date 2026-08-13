@@ -1,10 +1,9 @@
 {
-  "frameWidth": 100,
-  "frameHeight": 100,
+  "spritesDir": "sprites",
   "animations": {
-    "idle":      { "row": 0, "startCol": 0, "frames": 6, "fps": 6 },
-    "listening": { "row": 1, "startCol": 0, "frames": 4, "fps": 8 },
-    "thinking":  { "row": 2, "startCol": 0, "frames": 4, "fps": 8 },
-    "speaking":  { "row": 3, "startCol": 0, "frames": 4, "fps": 10 }
+    "idle":      { "frames": ["shime1.png", "shime2.png", "shime3.png"], "fps": 3 },
+    "listening": { "frames": ["shime11.png", "shime12.png"], "fps": 3 },
+    "thinking":  { "frames": ["shime40.png"], "fps": 1 },
+    "speaking":  { "frames": ["shime1.png", "shime35.png"], "fps": 6 }
   }
 }
